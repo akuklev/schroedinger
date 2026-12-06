@@ -108,6 +108,8 @@ GitHub Pages publishes the `docs/` directory on `main`. To preview exactly what 
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ~~~
 
+The [shorter `/schoedinger/` address](https://akuklev.github.io/schoedinger/) serves the same HTML and loads all assets from this project. If you change the HTML, copy it to the [account site’s entry page](https://github.com/akuklev/akuklev.github.io/blob/main/schoedinger/index.html) and preserve its `<base>` and canonical link in the head.
+
 Edit `docs/index.html`, `docs/page.css` or `docs/page.js` to change the page directly. For changes to the literate model, Svelte components or translations, rebuild the files in `docs/assets/` and commit them with the change.
 
 The build uses a JDK, Kotlin/JS with the matching `kotlin-stdlib-js.klib` (tested with Kotlin 2.4), Node.js 20+, Pandoc, LuaLaTeX, latexmk, PGF/TikZ and dvisvgm. Set `KOTLIN_HOME` or put `kotlinc-js` on `PATH`. On macOS the script can use IntelliJ IDEA’s compiler and JDK. From the repository root:

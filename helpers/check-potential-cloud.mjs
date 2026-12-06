@@ -28,7 +28,10 @@ export async function checkPotentialCloud(browser) {
   const fixture = await build({ stdin: {
     contents: "export {createRenderer} from './quantum-gl.js'; export {SpatialCamera} from './spatial-camera.js';",
     resolveDir: fileURLToPath(new URL('.', import.meta.url))
-  }, bundle: true, write: false, format: 'iife', globalName: 'cloudFixture' });
+  }, bundle: true, write: false, format: 'iife', globalName: 'cloudFixture',
+    alias: { '#quantum-wasm': fileURLToPath(new URL('wasm/quantum.wasm', import.meta.url)) },
+    loader: { '.wasm': 'binary' }
+  });
   const page = await browser.newPage({viewport: {width:400, height:400}, deviceScaleFactor:1});
   try {
     await page.context().setOffline(true);
