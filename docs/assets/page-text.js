@@ -10,7 +10,13 @@ var real_part = '<math data-equation="real-part" display="inline" xmlns="http://
 var density = '<math data-equation="density" display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="false" form="prefix">|</mo><mi>\u03C8</mi><mo stretchy="false" form="postfix">|</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">{\\lvert\\psi\\rvert}^{2}</annotation></semantics></math>';
 
 // ../locales/controls.js
+var panelWords = {
+  en: { hideWidget: "Hide widget", showWidget: "Show", stationarySingle: "Stationary Wavefunction" },
+  de: { hideWidget: "Widget ausblenden", showWidget: "Anzeigen", stationarySingle: "Station\xE4re Wellenfunktion" },
+  ru: { hideWidget: "\u0421\u043A\u0440\u044B\u0442\u044C \u0432\u0438\u0434\u0436\u0435\u0442", showWidget: "\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u044C", stationarySingle: "\u0421\u0442\u0430\u0446\u0438\u043E\u043D\u0430\u0440\u043D\u0430\u044F \u0432\u043E\u043B\u043D\u043E\u0432\u0430\u044F \u0444\u0443\u043D\u043A\u0446\u0438\u044F" }
+};
 var dynamicEnglish = {
+  ...panelWords.en,
   state: "State",
   energy: "Energy, eV",
   fine: "Fine energy",
@@ -25,6 +31,7 @@ var dynamicEnglish = {
   rightSide: "from the right"
 };
 var german = {
+  ...panelWords.de,
   pageTitle: "1D-Schr\xF6dinger-Gleichung",
   yukawa: "Yukawa",
   morse: "Morse",
@@ -88,6 +95,7 @@ var german = {
   listing: "Quelltextlisting"
 };
 var russian = {
+  ...panelWords.ru,
   pageTitle: "\u0423\u0440\u0430\u0432\u043D\u0435\u043D\u0438\u0435 \u0428\u0440\u0451\u0434\u0438\u043D\u0433\u0435\u0440\u0430 (1D)",
   yukawa: "\u042E\u043A\u0430\u0432\u044B",
   morse: "\u041C\u043E\u0440\u0437\u0435",
